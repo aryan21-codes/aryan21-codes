@@ -39,13 +39,13 @@
 
 ---
 
- 📂 Projects i  have worked on
+ 📂 Projects built
 
 - `🎮 spotifyAir` — A gesture-based spotify controller using MediaPipe + OpenCV +pyauto
 - `📄 ai-resume-critique` — Python webapp that reads PDFs and give reviews on your resume according to the job role you have selected
 
 ---
-# mini projects for personal learning
+📂 Mini projects for personal learning
 - QR code generator along with auth- A qr code generator website whih would give qr code for any text or url along with supabase auth integration
 - Weather app- current weather website using weather api (deployed it using tinny)
 - simple todo list - simple todo list app with delete edit add feature for learning JS
