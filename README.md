@@ -43,6 +43,8 @@
 
 - `🎮 spotifyAir` — A gesture-based spotify controller using MediaPipe + OpenCV +pyauto
 - `📄 ai-resume-critique` — Python webapp that reads PDFs and give reviews on your resume according to the job role you have selected
+- `🚨Emergency Buddy Website` - Full Stack Emergency SOS App using Twilio API and along with Gemini supported Hybrid Chatbot ( Backend - Flask && Frontend - Html, css ,js)
+- `🎬Movie Recommendation Website` - Movie recommendation website using TMDB API and optimized search engine for reduced API calls
 
 ---
 📂 Mini projects for personal learning
